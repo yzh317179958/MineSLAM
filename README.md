@@ -1,12 +1,3 @@
-# MineSLAM — Underground Mine Autonomous Inspection Rover SLAM
-
-**Overview (English):** Core SLAM & multi-sensor localization module developed under **China's 14th Five-Year National Key R&D Program (`2021YFC3001302`)** in collaboration with Shandong Gold Group. Designed for GPS-denied, low-light, high-dust underground metal mines on a custom tracked rover platform:
-- Tightly coupled **16-beam 3D LiDAR + Industrial IMU + Stereo Camera** extrinsic calibration (`±0.05°`) and LIO-SAM factor-graph optimization.
-- BFS-based point-cloud outlier removal (`-32%` to `-42%` dust/noise artifacts) and continuous-time IMU angular-velocity motion distortion compensation.
-- OctoMap 3D-to-5cm 2D occupancy grid pipeline for autonomous path planning; deployed across **3 underground mines in Laizhou, Shandong** (reducing 1,500+ high-risk manual inspections; rated **"Excellent"** by the National Expert Panel).
-
----
-
 #  MineSLAM：基于LIO-SAM的非煤矿井危险征兆智能巡检无人车
 
 该项目来源于国家重点研发计划项目：**《地下非煤矿山危险征兆智能巡检关键技术及装备2021YFC3001302》** 子课题。**MineSLAM** 是一套面向非煤矿井复杂地下环境的智能巡检机器人系统，搭载基于LIO-SAM的改进算法，结合激光雷达、IMU、双目相机等导航定位传感器，以及透水、地压、有毒气体传感器，用于识别潜在危险征兆。实现无人化自主巡检，提高矿井安全管理效率。该项目与**山东黄金集团**展开合作，以山东莱州焦家金矿为示范矿区完成应用示范及验收工作。该系统以**自研履带式无人车**为平台，适用于狭窄、不平整、无GPS信号的地下矿井环境，具备高鲁棒性的实时定位与智能识别能力。
